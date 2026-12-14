@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101321">
+  <meta name="description" content="Runner 3D — jogo de corrida infinita. Baixe para Windows ou Android.">
+  <title>Runner 3D — Site oficial</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0c0f1b;--panel:#151a2b;--muted:#aeb7cc;--cyan:#52e2e5;--pink:#ff5b9d;--line:#293149}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 5%,#25345b 0,transparent 35%),linear-gradient(160deg,#0c0f1b,#11172a 55%,#101321);color:#fff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;min-height:100vh}
+    a{color:inherit}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}.top{display:flex;align-items:center;justify-content:space-between;padding:24px 0}.brand{font-weight:950;letter-spacing:.08em;font-size:19px}.brand span{color:var(--cyan)}nav{display:flex;gap:22px;color:var(--muted);font-size:14px}nav a{text-decoration:none}nav a:hover{color:#fff}
+    .hero{padding:70px 0 76px;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.eyebrow{display:inline-flex;border:1px solid #3c5870;background:#17283b;color:var(--cyan);padding:8px 12px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+    h1{font-size:clamp(52px,8vw,92px);line-height:.92;letter-spacing:-.065em;margin:22px 0 18px;font-weight:1000}h1 em{font-style:normal;color:var(--cyan);text-shadow:0 0 30px #52e2e544}.lead{color:var(--muted);font-size:18px;line-height:1.7;max-width:570px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:12px;text-decoration:none;font-weight:850;border:1px solid transparent;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(110deg,var(--cyan),#82f4c8);color:#07131a;box-shadow:0 10px 35px #52e2e533}.secondary{border-color:#46516b;background:#171d30}.visual{min-height:330px;border:1px solid #34405b;border-radius:28px;background:linear-gradient(145deg,#27385b,#172139 55%,#20203a);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 25px 90px #0007}.visual:before,.visual:after{content:"";position:absolute;width:230px;height:230px;border:2px solid #52e2e544;transform:rotate(45deg);border-radius:35px}.visual:after{width:160px;height:160px;border-color:#ff5b9d66;transform:rotate(22deg)}.runner{font-size:100px;filter:drop-shadow(0 15px 12px #0008);z-index:1}.visual small{position:absolute;bottom:22px;color:#c9d4ec;letter-spacing:.18em;font-weight:800;font-size:11px}
+    section{padding:35px 0 65px}.section-head{margin-bottom:22px}.section-head h2{font-size:30px;letter-spacing:-.04em;margin:0 0 8px}.section-head p{color:var(--muted);margin:0}.downloads{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,#1a2136,#131827);border:1px solid var(--line);border-radius:18px;padding:23px;display:flex;flex-direction:column;min-height:220px}.card .ico{font-size:30px}.card h3{font-size:20px;margin:16px 0 8px}.card p{color:var(--muted);line-height:1.6;font-size:14px;margin:0 0 22px;flex:1}.card .btn{width:100%;font-size:14px}.note{border:1px solid #34405b;background:#141b2d;padding:18px 20px;border-radius:14px;color:var(--muted);line-height:1.6;margin-top:18px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{border:1px solid var(--line);background:#141a2a;border-radius:15px;padding:18px}.feature b{display:block;margin-bottom:7px}.feature span{color:var(--muted);font-size:14px;line-height:1.5}footer{border-top:1px solid var(--line);padding:25px 0 35px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer a{color:var(--cyan);text-decoration:none}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:45px 0 55px}.visual{min-height:230px}.runner{font-size:75px}.downloads,.features{grid-template-columns:1fr}nav{gap:12px;font-size:12px}.top{align-items:flex-start}.lead{font-size:16px}}
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <div class="brand">RUNNER <span>3D</span></div>
+    <nav aria-label="Navegação"><a href="#downloads">Downloads</a><a href="#sobre">Sobre</a><a href="https://github.com/Rainn7yt/Runner-3D/releases">Releases</a></nav>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <div>
+        <span class="eyebrow">Jogo independente · v1.0.1</span>
+        <h1>RUNNER<br><em>3D</em></h1>
+        <p class="lead">Prepare-se para correr, desviar dos obstáculos e encarar o desafio. Escolha sua plataforma e entre na corrida!</p>
+        <div class="actions"><a class="btn primary" href="#downloads">BAIXAR AGORA ↓</a><a class="btn secondary" href="https://github.com/Rainn7yt/Runner-3D">Ver projeto no GitHub ↗</a></div>
+      </div>
+      <div class="visual" aria-label="Arte ilustrativa do Runner 3D"><div class="runner">🏃</div><small>CORRA · DESVIE · SUPERE</small></div>
+    </div>
+    <section class="wrap" id="downloads">
+      <div class="section-head"><h2>Escolha sua versão</h2><p>Downloads oficiais da versão 1.0.1.</p></div>
+      <div class="downloads">
+        <article class="card"><div class="ico">🖥️</div><h3>Windows — Instalador</h3><p>Instalação guiada para Windows. Arquivo Runner3D-Setup.exe.</p><a class="btn primary" href="https://github.com/Rainn7yt/Runner-3D/releases/download/v1.0.1/Runner3D-Setup.exe">Baixar Setup</a></article>
+        <article class="card"><div class="ico">📦</div><h3>Windows — ZIP</h3><p>Versão compactada para extrair e executar no computador. Arquivo Runner3D-Windows.zip.</p><a class="btn secondary" href="https://github.com/Rainn7yt/Runner-3D/releases/download/v1.0.1/Runner3D-Windows.zip">Baixar ZIP</a></article>
+        <article class="card"><div class="ico">📱</div><h3>Android — APK</h3><p>Pacote de instalação para dispositivos Android. Arquivo Runner3D.apk.</p><a class="btn secondary" href="https://github.com/Rainn7yt/Runner-3D/releases/download/v1.0.1/Runner3D.apk">Baixar APK</a></article>
+      </div>
+      <div class="note">Os arquivos são distribuídos pela página oficial de Releases do GitHub. No Android, instale apenas se você confiar na origem do arquivo e siga os avisos de segurança do seu dispositivo.</div>
+    </section>
+    <section class="wrap" id="sobre">
+      <div class="section-head"><h2>Sobre o Runner 3D</h2><p>Um endless runner com identidade própria.</p></div>
+      <div class="features">
+        <div class="feature"><b>🏃 Corrida e desafios</b><span>Corra, pule, deslize e desvie dos obstáculos pelo caminho.</span></div>
+        <div class="feature"><b>🪙 Colete recompensas</b><span>Junte moedas durante suas partidas e personalize sua experiência.</span></div>
+        <div class="feature"><b>🎮 Diferentes modos</b><span>Explore modos de jogo e continue melhorando sua pontuação.</span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 Runner 3D. Projeto independente.</span><span><a href="https://github.com/Rainn7yt/Runner-3D/releases">Releases</a> · <a href="https://github.com/Rainn7yt/Runner-3D">GitHub</a></span></footer>
+</body>
+</html>
